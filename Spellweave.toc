@@ -1,0 +1,19 @@
+## Interface: 16001
+## Title: Tylesser - Spellweave
+## Notes: Your cast bar in the look of what you cast: spell schools, fishing, crafting and more, ornate looks with particles, ticks, latency and enemy interrupt marks. For WoW Forever.
+## Author: Tylesser
+## Version: @project-version@
+## SavedVariables: SpellweaveDB, TylesserTheme
+## IconTexture: Interface\AddOns\Spellweave\Media\Icon
+## X-License: MIT
+## X-Website: https://tylesser.com/spellweave/
+
+Tylesser.lua
+Locales.lua
+CastLocales.lua
+Host.lua
+Styles.lua
+FX.lua
+CastBars.lua
+Gallery.lua
+Options.lua
