@@ -22,3 +22,5 @@ only** (Interface 16001), like Codex. Workspace conventions in `E:/Games/Wow/CLA
   its edge on a violet tile). resvg-js was missing on 2026-12-13: the SVG came from icons.js with a stand-in renderer
   and the PNGs / Icon.tga from a headless Edge screenshot and Pillow.
 - Tests: `node run.js sw_test.lua E:/Games/Wow/Addons/Spellweave` (this addon) and `codex_bars_test.lua` (the feature).
+- Published 2026-12-13 (the user's "lets deploy all. you can create projects"): GitHub Tylesser/Spellweave (public), CurseForge 1871295
+  (awaits moderator approval at first), Wago mKOakENx (slug tylesser-spellweave). 1.0.0 the same day.

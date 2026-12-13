@@ -6,6 +6,8 @@
 ## SavedVariables: SpellweaveDB, TylesserTheme
 ## IconTexture: Interface\AddOns\Spellweave\Media\Icon
 ## X-License: MIT
+## X-Curse-Project-ID: 1871295
+## X-Wago-ID: mKOakENx
 ## X-Website: https://tylesser.com/spellweave/
 
 Tylesser.lua
