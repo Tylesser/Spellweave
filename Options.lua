@@ -14,6 +14,7 @@ local panel, view
 local MODES = {
   { key = "simple", name = L["Match the spell"] },
   { key = "ornate", name = L["Match the spell, ornate"] },
+  { key = "real", name = L["Match the spell, realistic"] },
   { key = "plain", name = L["The game's own bar"] },
 }
 
@@ -30,7 +31,7 @@ local CHECKS = {
   { key = "enemyStripes", name = L["Enemy casts: stripes when you can't"] },
 }
 
-local GROUPS = { school = L["Spell schools"], activity = L["What you are doing"], ornate = L["Ornate"] }
+local GROUPS = { school = L["Spell schools"], activity = L["What you are doing"], ornate = L["Ornate"], real = L["Realistic"] }
 
 local function Label(parent, text, small)
   local label = parent:CreateFontString(nil, "OVERLAY", small and "GameFontHighlightSmall" or "GameFontNormal")
@@ -94,6 +95,10 @@ local function SampleKey()
   if mode == "ornate" then
     return CB.ORNATE_OF[sample] or sample
   end
+  if mode == "real" then
+    local ornate = CB.ORNATE_OF[sample]
+    return (ornate and CB.REAL_OF[ornate]) or CB.REAL_OF[sample] or ornate or sample
+  end
   if mode == "plain" then
     return nil
   end
@@ -142,7 +147,7 @@ local function Refresh()
   view.status:SetText(CB.StatusText())
   local db = CB.DB()
   view.mode:SetText(ModeName(db.mode))
-  local matching = db.mode == "simple" or db.mode == "ornate"
+  local matching = db.mode == "simple" or db.mode == "ornate" or db.mode == "real"
   view.sampleButton:SetText(CB.STYLES[view.sample or "fire"].name)
   view.sampleButton:SetEnabled(matching)
   for _, check in ipairs(view.checks) do
@@ -161,7 +166,8 @@ local function Build()
   view.status:SetTextColor(T.MUTED[1], T.MUTED[2], T.MUTED[3])
   view.status:SetPoint("TOPLEFT", 0, 0)
   view.status:SetWidth(WIDTH)
-  local about = Label(content, L["Your cast bar takes the look of what you cast: fire, frost, shadow and the other schools, or what you are doing (your hearthstone, a mount, fishing, crafting, gathering, opening a lock, a bandage). The ornate looks add a frame, end caps and particles. Spells are known by their ID, in every language."], true)
+  local about = Label(content, L["Your cast bar takes the look of what you cast: fire, frost, shadow and the other schools, or what you are doing (your hearthstone, a mount, fishing, crafting, gathering, opening a lock, a bandage). The ornate looks add a frame, end caps and particles. Spells are known by their ID, in every language."]
+    .. " " .. L["The realistic looks add simulated fire, smoke, ice, lightning and water, and a frame of their own."], true)
   about:SetPoint("TOPLEFT", view.status, "BOTTOMLEFT", 0, -10)
   about:SetWidth(WIDTH)
   about:SetWordWrap(true)
@@ -195,7 +201,7 @@ local function Build()
   view.sampleButton:SetScript("OnClick", function(self)
     local choices = {}
     for _, key in ipairs(CB.ORDER) do
-      if CB.STYLES[key].group ~= "ornate" then
+      if CB.STYLES[key].group ~= "ornate" and CB.STYLES[key].group ~= "real" then
         choices[#choices + 1] = { key = key, text = CB.STYLES[key].name }
       end
     end

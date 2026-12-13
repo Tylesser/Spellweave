@@ -14,7 +14,9 @@ Tylesser.lua
 Locales.lua
 CastLocales.lua
 Host.lua
+Real.lua
 Styles.lua
+RealCast.lua
 FX.lua
 CastBars.lua
 Gallery.lua

@@ -31,6 +31,8 @@ T.Translations("deDE", {
   ["Your cast bar in the look of what you cast, with ticks, latency, pushback and enemy interrupt marks."] = "Deine Zauberleiste im Look dessen, was du wirkst, mit Ticks, Latenz, Zurücksetzung und Unterbrechungsmarken bei Feinden.",
   ["Click: the options and a sample bar."] = "Klick: die Optionen und eine Beispielleiste.",
   ["/spellweave opens the options. /spellweave looks, status, feedback."] = "/spellweave öffnet die Optionen. /spellweave looks, status, feedback.",
+  ["Match the spell, realistic"] = "Passend zum Zauber, realistisch",
+  ["The realistic looks add simulated fire, smoke, ice, lightning and water, and a frame of their own."] = "Die realistischen Looks bringen simuliertes Feuer, Rauch, Eis, Blitze und Wasser und einen eigenen Rahmen.",
 })
 
 T.Translations("frFR", {
@@ -61,6 +63,8 @@ T.Translations("frFR", {
   ["Your cast bar in the look of what you cast, with ticks, latency, pushback and enemy interrupt marks."] = "Votre barre d'incantation à l'image de ce que vous lancez, avec ticks, latence, recul et marques d'interruption ennemies.",
   ["Click: the options and a sample bar."] = "Clic : les options et une barre d'exemple.",
   ["/spellweave opens the options. /spellweave looks, status, feedback."] = "/spellweave ouvre les options. /spellweave looks, status, feedback.",
+  ["Match the spell, realistic"] = "Selon le sort, réaliste",
+  ["The realistic looks add simulated fire, smoke, ice, lightning and water, and a frame of their own."] = "Les aspects réalistes ajoutent du feu, de la fumée, de la glace, des éclairs et de l'eau simulés, et leur propre cadre.",
 })
 
 T.Translations("esES", {
@@ -91,6 +95,8 @@ T.Translations("esES", {
   ["Your cast bar in the look of what you cast, with ticks, latency, pushback and enemy interrupt marks."] = "Tu barra de lanzamiento con el aspecto de lo que lanzas, con tics, latencia, retroceso y marcas de interrupción enemigas.",
   ["Click: the options and a sample bar."] = "Clic: las opciones y una barra de muestra.",
   ["/spellweave opens the options. /spellweave looks, status, feedback."] = "/spellweave abre las opciones. /spellweave looks, status, feedback.",
+  ["Match the spell, realistic"] = "Según el hechizo, realista",
+  ["The realistic looks add simulated fire, smoke, ice, lightning and water, and a frame of their own."] = "Los aspectos realistas añaden fuego, humo, hielo, rayos y agua simulados, y un marco propio.",
 })
 
 T.Translations("ruRU", {
@@ -121,6 +127,8 @@ T.Translations("ruRU", {
   ["Your cast bar in the look of what you cast, with ticks, latency, pushback and enemy interrupt marks."] = "Ваша полоса заклинаний в стиле того, что вы применяете: тики, задержка, откат и метки прерывания у врагов.",
   ["Click: the options and a sample bar."] = "Щелчок: настройки и образец полосы.",
   ["/spellweave opens the options. /spellweave looks, status, feedback."] = "/spellweave открывает настройки. /spellweave looks, status, feedback.",
+  ["Match the spell, realistic"] = "По заклинанию, реалистично",
+  ["The realistic looks add simulated fire, smoke, ice, lightning and water, and a frame of their own."] = "Реалистичные стили добавляют имитацию огня, дыма, льда, молний и воды и собственную рамку.",
 })
 
 T.Translations("ptBR", {
@@ -151,4 +159,6 @@ T.Translations("ptBR", {
   ["Your cast bar in the look of what you cast, with ticks, latency, pushback and enemy interrupt marks."] = "Sua barra de lançamento com o visual do que você lança, com pulsos, latência, recuo e marcas de interrupção inimigas.",
   ["Click: the options and a sample bar."] = "Clique: as opções e uma barra de exemplo.",
   ["/spellweave opens the options. /spellweave looks, status, feedback."] = "/spellweave abre as opções. /spellweave looks, status, feedback.",
+  ["Match the spell, realistic"] = "Conforme o feitiço, realista",
+  ["The realistic looks add simulated fire, smoke, ice, lightning and water, and a frame of their own."] = "Os visuais realistas adicionam fogo, fumaça, gelo, raios e água simulados, e uma moldura própria.",
 })

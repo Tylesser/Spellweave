@@ -10,6 +10,7 @@ only** (Interface 16001), like Codex. Workspace conventions in `E:/Games/Wow/CLA
   `OnEnabled()`; the gallery (`CB.Gallery()`, every look casting) also `GALLERY_NAME`, `NewWindow(name, title)`, `Text(parent, size, kind)`. Here `Host.lua` (SpellweaveDB.settings; start at PLAYER_LOGIN); in Codex `Modules/Bars/CastHost.lua`.
   Design notes (looks, spell matching, the drawing, enemy marks) are in the files' headers and in Codex's CLAUDE.md
   (Cast bars).
+- Realistic looks (2026-12-13): Real.lua, RealCast.lua are Codex's `Modules/Bars` files byte for byte too; their textures are in `Media/Real` (written by `tools/bars-gallery/export/write_bars.py`). See Codex's CLAUDE.md (Realistic looks).
 - **One copy runs.** Codex's module has `standalone = "Spellweave"`: while this addon is loaded Codex leaves the job to
   it. If the player forces Codex's copy on, `TylesserCodex.CastBarsModuleOn()` is true at PLAYER_LOGIN and Spellweave
   stays idle. While Spellweave runs it lends `TylesserCodex.CastEnemy` (only if Codex hasn't set it) so Codex's own

@@ -15,7 +15,11 @@ lock, a bandage. It is also a module of [Tylesser - Codex](https://tylesser.com/
 - **Ornate looks**: a coloured frame, end caps and particles that leave the bar: Inferno, Glacier, Void Maw,
   Radiance, Stormcaller, Magma, Tidecaller, Starfall, Felblaze, Orrery, Wildgrowth and Blossom. Warlock fire burns
   green, shaman lightning crackles, shaman heals are water, druid moon spells are starlit.
-- **One look for everything** if you prefer: pick any of the 29.
+- **Realistic looks**: a moving fill baked from a simulation, a frame of its own and effects that leave the bar:
+  Wildfire (flames, embers, smoke), Fel Pyre, Frostbite (ice crystals grow on the frame and shatter), Arcane Torrent,
+  Umbral, Dawnlight, Overgrowth (a vine with leaves and flowers), Thunderhead (lightning), Lava Flow, Breaking Wave,
+  Plague, Comet, Homecoming, Forge, Sands of Time and Spirit Wisps. "Match the spell, realistic" picks them per spell.
+- **One look for everything** if you prefer: pick any of the 45.
 - **Cast states**: a mark per tick on channels (Drain Life, Arcane Missiles, bandages...), a latency zone at the end
   of a cast, the time lost to pushback marked in red stripes, a red shake when you are interrupted, a flash when a
   cast finishes, and a count when you craft a queue ("3 / 20").
