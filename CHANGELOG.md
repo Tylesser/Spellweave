@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.2.0
+
+- Every class cast and channel now has its look, including Forever's talents and runes (Arcane Blast, Arcane Wrath, Frostfire and Spellfrost Bolt, Mind Sear, Mind Spike, Penance, Vampiric Touch, Chaos Bolt, Incinerate, Shadowflame, Healing Rain, Nourish, Wild Growth, Revive, Slam, Sniper Shot and more). Channels like Mind Sear and Arcane Wrath show their ticks.
+
 ## 1.1.0
 
 - **Realistic cast bar looks** (sixteen new looks, made like Proc Glow's realistic shows): Wildfire, Fel Pyre, Frostbite, Arcane Torrent, Umbral, Dawnlight, Overgrowth, Thunderhead, Lava Flow, Breaking Wave, Plague, Comet, Homecoming, Forge, Sands of Time and Spirit Wisps. Each has a moving fill (burning coals, cracked ice, lava with a glowing crust, water with caustic light...), a frame of its own (forged iron, gold, elven silver, carved stone, bound wood) and effects that leave the bar: flames licking up with embers and smoke, ice crystals growing on the frame and shattering when the cast ends, lightning running along it, a vine with leaves and flowers, molten drops, a breaking wave, a comet with shooting stars, wisps with trails. **Match the spell, realistic** gives each spell its realistic look (drains get Plague, summons Sands of Time, resurrections Spirit Wisps, portals Homecoming), or pick one for every cast. They show in the Show all looks window too.
