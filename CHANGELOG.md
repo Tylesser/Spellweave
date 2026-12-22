@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.2.1
+
+- Shared window code updated (no visible change in Spellweave).
+
 ## 1.2.0
 
 - Every class cast and channel now has its look, including Forever's talents and runes (Arcane Blast, Arcane Wrath, Frostfire and Spellfrost Bolt, Mind Sear, Mind Spike, Penance, Vampiric Touch, Chaos Bolt, Incinerate, Shadowflame, Healing Rain, Nourish, Wild Growth, Revive, Slam, Sniper Shot and more). Channels like Mind Sear and Arcane Wrath show their ticks.
